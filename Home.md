@@ -29,3 +29,13 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 ## Copyright.
 ### Autores y derechos de imagen. 
 
+* Animaciones de Madoka.
+ * [Personaje de Madoka.](http://konbe.deviantart.com/gallery/?catpath=/)
+ * [Plataformas.](http://www.spriters-resource.com/)
+
+
+* Imágenes usadas en la  wiki.
+ * [goshman (tumblr)](http://goshman.tumblr.com/post/66454495565/i-decided-to-make-a-masterpost-of-all-the).
+ * [fanart.tv](https://fanart.tv/fanart/tv/219181/clearart/puella-magi-madoka-magica-50166f7a32a15.png).
+ * [sonifucsion wikia.] (http://vignette2.wikia.nocookie.net/sonicfusion/images/9/92/Puella_Magi_Madoka_Magica_-_Logo.png/revision/latest?cb=20130514080346&path-prefix=es)
+
