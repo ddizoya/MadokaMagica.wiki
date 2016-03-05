@@ -2,8 +2,8 @@
 
 ## Tabla de contenidos.
 
-* [Introducción.](##Introducción)
- * [Introducción al juego.]()
+* [Introducción.](##introducción)
+ * [Introducción al juego.](###introducción-al-juego)
 * [Actualizaciones.]()
  * [Notas sobre actualizaciones.]()
 * [Copyright.]()
