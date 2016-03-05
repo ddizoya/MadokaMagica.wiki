@@ -1,10 +1,10 @@
-## ¡Bienvenido/a a la wiki de MadokaMagica Demo! 
+# ¡Bienvenido/a a la wiki de MadokaMagica Demo! 
 
-### ïndice.
+## Tabla de contenidos.
 
-* Introducción.
- * Introducción al juego.
-* Actualizaciones.
- * Notas sobre actualizaciones.
-* Copyright.
- * Autores y derechos de imagen. 
+* [Introducción.]()
+ * [Introducción al juego.]()
+* [Actualizaciones.]()
+ * [Notas sobre actualizaciones.]()
+* [Copyright.]()
+ * [Autores y derechos de imagen.]()
