@@ -1,1 +1,1 @@
-![](http://arinashi.com/img/70xhmazf.jpg)
+![](http://vignette1.wikia.nocookie.net/madoka/images/3/33/Madokamagica_portal.jpg/revision/latest?cb=20131025204129)
