@@ -1,1 +1,1 @@
-Welcome to the MadokaMagica wiki!
+r
