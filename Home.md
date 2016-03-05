@@ -19,14 +19,16 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 ## Características.
 ### Notas sobre el juego.
 > El juego está inacabado. Próximamente se enumerarán más características con su desarrollo. 
-
-* Creación de animaciones _stand, jumping, walking, attacking_. _Esta última todavía no está implementada en la actual versión de la demo._
-* Salto usandeventos de clic. _Próximamente implementado a eventos táctiles para Android._
+Implementaciones hechas hasta la fecha:
+* Animaciones _stand, jumping, walking, attacking_. _Esta última todavía no está implementada en la actual versión de la demo._
+* Salto mediante de clic del ratón. _Próximamente implementado a eventos táctiles para Android._
 * Prefabs de diferentes componentes. 
 * Generador automático de baldosas de tres niveles.
 * Reajuste de resolución automático según el tipo de pantalla de dispositivo.
 * Seguimiento de la cámara al personaje.
 * Destrucción automática de baldosas para liberar memoria.
+* Sistema de puntuación del personaje.
+* Sistema de detección de caída del personaje al vacío. 
 
 ## Copyright.
 ### Autores y derechos de imagen. 
