@@ -1,1 +1,1 @@
-![](https://fanart.tv/api/download.php?type=download&image=19557&section=1)
+![](https://fanart.tv/fanart/tv/219181/clearart/puella-magi-madoka-magica-50166f7a32a15.png)
