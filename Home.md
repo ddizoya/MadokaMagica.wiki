@@ -12,9 +12,17 @@
 
 ## Introducción.
 ### Introducción al juego.
+El juego está basada en la serie de animación Puella Magi Madoka Magica (_魔法少女まどか☆マギカ?_ _Mahō Shōjo Madoka Magica_ en japonés), donde una serie de chicas son convertidas en chicas mágicas que pelean contra brujas. 
 
-Básicamente es un juego de tipo infinite runner, en el que además nos topamos con la dificultad añadida de no caer de las plataformas. Cuanto más avancemos, más puntuación obtendremos. Y si conseguimos obtener a los diferentes kyubeys que irán apareciendo, mejor. 
+Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que además de toparnos con la dificultad añadida de no caer de las plataformas, debemos alcanzar los diferentes kyubeys y durar el máximo tiempo posible para obtener una mayor puntuación. 
 
 ## Características.
 ### Notas sobre el juego.
+1. Creación de animaciones: stand, jumping, walking, attacking. Esta última todavía no está implementada en la actual versión de la demo. 
+2. Salto usando eventos de clic. Próximamente implementado a eventos táctiles para Android. 
+3. Perfabs de diferentes componentes.
+4. Generador automático de baldosas de tres niveles.
+5. Reajuste de resolución automático según el tipo de pantalla de dispositivo.
+6. Seguimiento de la cámara al personaje.
+7. Destrucción automática de baldosas para liberar memoria.
 
