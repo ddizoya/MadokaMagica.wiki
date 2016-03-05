@@ -1,1 +1,1 @@
-![](https://subtlechaos.files.wordpress.com/2011/04/vlcsnap-0000118.png)
+![](https://fanart.tv/api/download.php?type=download&image=19557&section=1)
