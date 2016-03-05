@@ -1,6 +1,7 @@
 ### Listado de fuentes.
 ### Animaciones de Madoka.
-
+1. [Personaje de Madoka.](http://konbe.deviantart.com/gallery/?catpath=/)
+2. [Plataformas.](http://www.spriters-resource.com/)
 
 
 ### Imágenes usadas en la  wiki.
