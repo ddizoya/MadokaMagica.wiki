@@ -1,1 +1,1 @@
-![](http://vignette1.wikia.nocookie.net/madoka/images/3/33/Madokamagica_portal.jpg/revision/latest?cb=20131025204129)
+![](https://subtlechaos.files.wordpress.com/2011/04/vlcsnap-0000118.png)
