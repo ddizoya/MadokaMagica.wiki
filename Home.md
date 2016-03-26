@@ -26,8 +26,16 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 * Reajuste de resolución automático según el tipo de pantalla de dispositivo.
 * Seguimiento de la cámara al personaje.
 * Destrucción automática de baldosas para liberar memoria.
+* Generación automática de personaje secundario.
+* Destrucción del personaje al caer al vacío.
 * Sistema de puntuación del personaje.
 * Sistema de detección de caída del personaje al vacío. 
+* Fondo efecto scroll parallax de 4 niveles.
+* 3 sonidos distintos para el salto del personaje, uno para botones y otro para personaje secundario al ser alcanzado, y música ambiente. 
+* Cámara secundaria GameOver implementada.
+* Creación de una primera escena a modo de portada del juego.
+
+
 
 ## Copyright.
 ### Autores y derechos de imagen. 
