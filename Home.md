@@ -64,6 +64,17 @@ En cuanto se le notifica al objeto que instancia este script que nuestro persona
 Controla el comportamiento del objetos animados que aparecen en escena. Aparecen con cuerpo, el cual desaparece al entrar en contacto con algún conlisionador. Esto permite poder generarlos desde el aire, hasta que acaban posándose sobre las plataformas automáticamente. Los que caen al vacío se destruyen con colisionadores que instancian el script Destructot.cs.
 Sin embargo, si entran en contacto con el personaje principal, éste conseguirá puntos extra.
 
+> Madoka.cs
+
+Clase que rige el comportamiento del personaje principal. En ella se evalúan ciertos requisitos que tiene que tener el personaje para poder saltar, como puede ser el que esté necesariamente en contacto con el suelo para saltar, mediante una Layer Mask.
+Si el personaje está parado, los generadores no se iniciarán. Al primer clic, el personaje comienza a moverse. Con los clics siguientes, simplemente saltará. 
+A su vez, desde esta clase, se notifica a las otras de estos cambios de comportamiento, y según estos cambios, se cargarán en pantalla los diferente animaciones.
+
+> NotificationCenter.cs
+
+Clase no propia y fundamental para notificar los cambios de comportamiento en objetos de la escena a otros objetos de la misma escena. Es empleado, por ejemplo, a la hora de avisar a los demás gameObjetcs que se activen, o se detengan, cuando el personaje se muere, que aumente la puntuación a medida de que una baldosa ha sido tocada, etc. 
+
+> 
 
 
 
