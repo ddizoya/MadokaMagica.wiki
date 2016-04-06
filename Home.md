@@ -1,4 +1,4 @@
-# ¡Bienvenido/a a la wiki de MadokaMagica Demo! 
+# ¡Bienvenido/a a MadokaMagica Wikia! 
 
 ## Tabla de contenidos.
 
