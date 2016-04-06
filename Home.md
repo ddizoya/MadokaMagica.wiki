@@ -34,6 +34,9 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 * 3 sonidos distintos para el salto del personaje, uno para botones y otro para personaje secundario al ser alcanzado, y música ambiente. 
 * Cámara secundaria GameOver implementada.
 * Creación de una primera escena a modo de portada del juego.
+* Implementada animación final de GameOver.
+* Implementado la puntuación reccord, que registra la puntuación máxima obtenida.
+* Implementado serialización de las puntuaciones a ficheros.
 
 
 
