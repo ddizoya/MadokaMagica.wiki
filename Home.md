@@ -112,7 +112,7 @@ Tiene los valores que van a ser usados en la cámara de GameOver, como los texto
  * [sonifucsion wikia.] (http://vignette2.wikia.nocookie.net/sonicfusion/images/9/92/Puella_Magi_Madoka_Magica_-_Logo.png/revision/latest?cb=20130514080346&path-prefix=es)
  * [Decretum 【Soft 8-bit】](https://www.youtube.com/watch?v=hQ9dwLE-Dt0)
  * [【Music Box/オルゴール】Sis Puella Magica - 魔法少女まどか☆マギカ](https://www.youtube.com/watch?v=XBOTH0hKAy4)
- * [freesound.org](freesound.org)
+ * [freesound.org](http://www.freesound.org/)
 * Wikia.
  * [goshman (tumblr)](http://goshman.tumblr.com/post/66454495565/i-decided-to-make-a-masterpost-of-all-the).
  * [fanart.tv](https://fanart.tv/fanart/tv/219181/clearart/puella-magi-madoka-magica-50166f7a32a15.png).
