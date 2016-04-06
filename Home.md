@@ -6,6 +6,8 @@
  * [Introducción al juego.](#introducción-al-juego)
 * [Características.](#características)
  * [Notas sobre el juego.](#notas-sobre-el-juego)
+* [Documentación](#documentación)
+ * [Clases](#clases)
 * [Copyright.](#copyright)
  * [Autores y derechos de imagen.](#autores-y-derechos-de-imagen)
 
