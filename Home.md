@@ -42,6 +42,32 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 
 ## Documentación.
 ### Clases.
+> ActivarGameOver.cs
+
+Cuando el personaje muere, activa la cámara GameOver.
+
+> AspectUtility.cs
+
+Script no propio que redimensiona el juego a la pantalla del dispositivo. Lo hacemos con una relación 16:9.
+[Aquí](http://wiki.unity3d.com/index.php?title=AspectRatioEnforcer) el enlace original.
+
+> Destructor.cs
+
+Destruye gameObjects. Usando colisionadores laterales/inferiores que instancian este script, destruímos todos los objetos con los que se choca. En el caso de ser el personaje principal, se destruye y se notifica de que ha muerto.
+
+> Generador.cs
+
+En cuanto se le notifica al objeto que instancia este script que nuestro personaje está andando, comenzarán a generarse las plataformas/objetos animados. Mientras el personaje siga vivo y corriendo, se generarán elementos en los ejes de coordenadas marcados desde la paleta de Unity. Si el personaje muere, la generación se interrumpe.
+
+> Kyubey.cs
+
+Controla el comportamiento del objetos animados que aparecen en escena. Aparecen con cuerpo, el cual desaparece al entrar en contacto con algún conlisionador. Esto permite poder generarlos desde el aire, hasta que acaban posándose sobre las plataformas automáticamente. Los que caen al vacío se destruyen con colisionadores que instancian el script Destructot.cs.
+Sin embargo, si entran en contacto con el personaje principal, éste conseguirá puntos extra.
+
+
+
+
+
 
 
 ## Copyright.
