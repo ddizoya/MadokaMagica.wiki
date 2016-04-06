@@ -62,7 +62,7 @@ En cuanto se le notifica al objeto que instancia este script que nuestro persona
 > Kyubey.cs
 
 Controla el comportamiento del objetos animados que aparecen en escena. Aparecen con cuerpo, el cual desaparece al entrar en contacto con algún conlisionador. Esto permite poder generarlos desde el aire, hasta que acaban posándose sobre las plataformas automáticamente. Los que caen al vacío se destruyen con colisionadores que instancian el script Destructot.cs.
-Sin embargo, si entran en contacto con el personaje principal, éste conseguirá puntos extra.
+Sin embargo, si entran en contacto con el personaje principal, éste conseguirá puntos extra (default = 4).
 
 > Madoka.cs
 
@@ -73,8 +73,23 @@ A su vez, desde esta clase, se notifica a las otras de estos cambios de comporta
 > NotificationCenter.cs
 
 Clase no propia y fundamental para notificar los cambios de comportamiento en objetos de la escena a otros objetos de la misma escena. Es empleado, por ejemplo, a la hora de avisar a los demás gameObjetcs que se activen, o se detengan, cuando el personaje se muere, que aumente la puntuación a medida de que una baldosa ha sido tocada, etc. 
+La clase se puede ver [aquí](http://wiki.unity3d.com/index.php?title=NotificationCenter).
 
-> 
+> Play.cs
+
+Evalúa las escenas que se van a cargar según los botones que pulsamos, y mediante SceneManager. Los botones tienen asignados ciertos tags, que permiten evaluar el comportamiento según su tag.
+
+> Punto.cs
+
+Incrementa un punto en el marcador si el personaje principal ha tocado una baldosa. Es un script que va instanciado en cada baldosa del juego e incrementan el valor del marcador (default = 1) mediante NotificationCenter, avisando a la clase Puntuación.
+
+> Puntuacion.cs
+
+Script que va sumando los puntos obtenidos, y los muestra en el marcador. 
+
+
+
+
 
 
 
