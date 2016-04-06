@@ -54,6 +54,9 @@ Script no propio que redimensiona el juego a la pantalla del dispositivo. Lo hac
 > Destructor.cs
 
 Destruye gameObjects. Usando colisionadores laterales/inferiores que instancian este script, destruímos todos los objetos con los que se choca. En el caso de ser el personaje principal, se destruye y se notifica de que ha muerto.
+> GameState.cs
+
+Script que se implementa en un gameObject, otorgándole la condición de estático, y sin perderse entre escenas, ni diplicarse. A través de este objeto implementamos métodos que son necesarios que se mantengan en segundo plano, como el registrar en un fichero una nueva puntuación reccord mayor a la existente, o cualquier dato de un posible menú que se pueda implementar.
 
 > Generador.cs
 
@@ -67,7 +70,7 @@ Sin embargo, si entran en contacto con el personaje principal, éste conseguirá
 > Madoka.cs
 
 Clase que rige el comportamiento del personaje principal. En ella se evalúan ciertos requisitos que tiene que tener el personaje para poder saltar, como puede ser el que esté necesariamente en contacto con el suelo para saltar, mediante una Layer Mask.
-Si el personaje está parado, los generadores no se iniciarán. Al primer clic, el personaje comienza a moverse. Con los clics siguientes, simplemente saltará. 
+Si el personaje está parado, los generadores no se iniciarán. Al primer clic, el personaje comienza a moverse. Con los clics siguientes, simplemente saltará. Cuando se mueve, al personaje se le aplica una velocidad, que es lo que hace que la escena se mueva, mientras le sigue la cámara.
 A su vez, desde esta clase, se notifica a las otras de estos cambios de comportamiento, y según estos cambios, se cargarán en pantalla los diferente animaciones.
 
 > NotificationCenter.cs
@@ -87,14 +90,18 @@ Incrementa un punto en el marcador si el personaje principal ha tocado una baldo
 
 Script que va sumando los puntos obtenidos, y los muestra en el marcador. 
 
+> Scroll.cs
 
+Maneja el comportamiento de las texturas del fondo, creando efecto scroll parallax de 4 niveles distintos. Si el personaje está quieto o se muere, el efecto parallax se detiene. 
+El efecto parallax se consigue moviendo, a diferentes velocidades, las texturas en bucle.
 
+> SeguirPJ.cs
 
+Instanciado por la cámara. Persigue al personaje una vez éste comienza a desplazarse, con un margen de diferencia, haciendo que el personaje se vea en el lado izquierdo de la pantalla. 
 
+> ValoresCamaraGameOver.cs
 
-
-
-
+Tiene los valores que van a ser usados en la cámara de GameOver, como los textos, o los sonidos. 
 
 ## Copyright.
 ### Autores y derechos de imagen. 
