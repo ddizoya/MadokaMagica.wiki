@@ -21,7 +21,7 @@ Básicamente, el juego MadokaMagica es de tipo _infinite runner_, en el que adem
 ## Características.
 ### Notas sobre el juego.
 > Implementaciones hechas hasta la fecha:
-* Animaciones _stand, jumping, walking.
+* Animaciones _stand, jumping, walking_.
 * Salto implementado como evento táctil. 
 * Prefabs de los diferentes componentes que se ven en las escenas. 
 * Generador automático de baldosas de tres niveles.
